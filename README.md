@@ -9,7 +9,6 @@
 
 ### 👨‍💻 About me
 
-- 🌱 I'm currently learning **RabbitMQ**
 - 🧑‍💼 All my projects are available at [**jhgaldino.github.io/portfolio**](https://jhgaldino.github.io/portfolio/)
 - 📫 Reach me at **contato.jhgs@gmail.com**
 - ⚡ Fun fact: I love building automation bots and APIs
