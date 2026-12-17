@@ -21,7 +21,7 @@
   <a href="https://dev.to/jhgaldino" target="_blank">
     <img src="https://img.shields.io/badge/dev.to-0A0A0A?style=for-the-badge&logo=dev.to&logoColor=white" alt="dev.to" />
   </a>
-  <a href="https://twitter.com/xeozea" target="_blank">
+  <a href="https://twitter.com/poliekos" target="_blank">
     <img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" alt="twitter" />
   </a>
   <a href="https://linkedin.com/in/jhgaldino" target="_blank">
